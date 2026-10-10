@@ -1,6 +1,6 @@
 # IDX Trade — Repository-Wide Team Status
 
-Last coordinated update: 2026-09-30 Asia/Jakarta
+Last coordinated update: 2026-10-10 Asia/Jakarta
 Canonical location: `main:coordination/TEAM_STATUS.md`
 
 ## Authority
@@ -53,15 +53,15 @@ capture systems.
 |---|---|---|---|
 | V4-X1 Clean alpha | `DONE` | Alpha science is frozen. | Keep it unchanged during downstream engineering. |
 | Research Integrity / Data QA Gate V1 | `BLOCKED` | Population completeness and historical as-of authority remain unknown; admission and closure cannot proceed. | Obtain one authoritative population-wide source contract. |
-| EOD Market Capture + prospective V4-X1 scoring | `ACTIVE` | Runtime `045e25a1` is live; the 2026-09-17 natural attempts did not create canonical prepared evidence. | Resolve the first production blocker, then observe the next genuine scheduled run. |
+| EOD Market Capture + prospective V4-X1 scoring | `ACTIVE` | User pause disables the cloud E2E POST_EOD capture; independent local `IDXTrade-ForwardEOD` processing remains enabled and no ZAPI dependency was found in its entrypoint. | Continue only on available inputs; resume capture on a future genuine session, with no backfill. |
 | 100-session prospective alpha evaluation | `BLOCKED` | Frozen access science is in place, but real production evidence is 2/100 and the admitted inventory/target attestation is unavailable. | Complete the separate pre-access closure; do not open protected outcomes. |
 | Decision policy | `DONE` | Decision V2 is the incumbent; decision research is closed. | Do not reopen tuning without explicit reprioritization. |
 | Sizing, Execution, and CA-aware paper foundations | `DONE` | Frozen foundations are retained; unsupported structural CA remains fail-closed. | Use the retained foundations in the E2E path. |
-| E2E Baseline Paper V1 integration | `ACTIVE` | Decision, sizing, execution, EOD/CA state, and the cloud adapter are in one integration lineage. | Verify the next eligible genuine paper cycle. |
-| E2E Paper cloud-first orchestration | `ACTIVE` | Checkout identity drift is repaired: `IDXTrade-E2E-Paper` and `IDXTrade-E2E-OfficialOpen` now use the clean pinned `32eaaa8e` checkout; the Sunday no-op made no provider/outcome access. | Wait for the next genuine scheduled POST_EOD. |
-| Cloudflare production readiness | `WAITING` | Current `origin/main` source has fresh byte-attested dormant active/preparation candidates; live traffic remains Version `322b598b` at 100% observe-only. Seven stale Cloudflare one-shot/controller tasks are disabled, and Windows V1 is the sole active automatic recovery controller. | Preserve observe-only state and wait for the next genuine scheduled canary; do not promote early. |
+| E2E Baseline Paper V1 integration | `PARKED` | The user-requested ZAPI pause stops scheduled E2E/Official Open acquisition; frozen Decision, sizing, execution, and paper contracts are unchanged. | Resume only after credential checks and review of missed-trigger safety; no backfill. |
+| E2E Paper cloud-first orchestration | `PARKED` | GitHub E2E/Official Open workflows and the local E2E/Official Open tasks are disabled; data and credentials are preserved. | Re-enable only the selected lanes after the owner resumes ZAPI and validates current inputs. |
+| Cloudflare production readiness | `WAITING` | Live production remains Version `322b598b` at 100% observe-only; the Windows V1 recovery watchdog is now disabled for the user pause. | Preserve observe-only state; any later recovery activation requires a separate readiness review. |
 | GitHub Actions cost optimization | `WAITING` | Normal-CI optimization is integrated; representative scheduled production measurements are pending. | Measure the next representative scheduled runs. |
-| Stockbit Intraday cloud migration | `ACTIVE` | Cloud schedule, smoke, and bridge-preflight work are in place; genuine production proof is pending. | Run one controlled future-session single-writer proof. |
+| Stockbit Intraday cloud migration | `PARKED` | The ZAPI-backed cloud production workflow is disabled; the Windows fallback was already disabled. Non-provider tests remain available. | Resume only after the owner decision and single-writer review. |
 | Capture/runtime repository hygiene V3 | `WAITING` | Registry and CI are complete; the local tag-capable atomic cleanup has not been applied. | Apply and verify the documented ref cleanup. |
 | Repository Orchestra policy | `DONE` | PR #128 was squash-merged to `main` at `3413c6f5`; MAIN/root is GPT-6.1 Sol High and configured `default`, `explorer`, and `worker` roles remain GPT-6 Luna XHigh. | Keep the root/worker split; no follow-up is currently required. |
 
@@ -69,11 +69,12 @@ capture systems.
 
 | Lane | Status | Progress / blocker | Next |
 |---|---|---|---|
-| Official Open Capture | `ACTIVE` | GitHub Actions capture writes to private R2 under the accepted implementation. | Continue scheduled observation. |
-| Stockbit Stream Capture | `ACTIVE` | Isolated cloud smoke passed; genuine scheduled top-200 proof is pending. | Observe the next eligible scheduled run. |
-| Stockbit Intraday Capture | `ACTIVE` | Cloud schedule is enabled and the Windows fallback remains available but disabled during cloud proof. | Verify the first eligible cloud post-close cycle. |
-| EOD Market Capture | `ACTIVE` | The 2026-09-17 natural attempts hit an IDX timeout, then missing same-session EOD input; the delayed final attempt crossed midnight. | Identify and close the first actual blocker without manual proof or backfill. |
-| Corporate Action Capture | `ACTIVE` | CA acquisition and attestation are integrated with the E2E path. | Verify the first genuine cloud cycle before retiring fallback. |
+| Official Open Capture | `PARKED` | GitHub cloud capture and the local task are disabled because the mixed transport path can call ZAPI; existing R2 evidence is retained. | Resume only after the owner decision and credential/input checks. |
+| Stockbit Stream Capture | `PARKED` | ZAPI-backed GitHub schedule and manual dispatch are disabled; existing R2 evidence is retained. | Resume only after the owner decision and credential checks. |
+| Stockbit Intraday Capture | `PARKED` | ZAPI-backed cloud schedule is disabled; the Windows fallback was already disabled. | Resume only after the owner decision and a single-writer check. |
+| EOD Market Capture | `PARKED` | Cloud POST_EOD capture is part of the paused E2E schedule; independent local ForwardEOD processing remains enabled. | Resume capture on a future genuine session; do not backfill. |
+| Corporate Action Capture | `PARKED` | Scheduled CA acquisition is integrated with the paused E2E path; existing evidence is retained. | Resume only after credentials and the CA source path are revalidated. |
+| ZAPI-dependent acquisition pause | `DONE` | Repository marker is `PAUSED_BY_USER`; ZAPI workflows and the local E2E/Official Open/dispatch watchdog tasks are disabled, with data and credentials preserved. | Keep paused until the owner resumes; begin with future observations only. |
 | Legacy Forward Open scaffold | `PARKED` | Superseded and retained only for exact historical recovery. | Archive the exact head, then remove only the live branch ref when authorized. |
 | Frontend monitoring | `PARKED` | Viewer/operations surface only. | Preserve historical model, score, and hover visibility. |
 
