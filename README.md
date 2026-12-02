@@ -1,8 +1,12 @@
-# IDX Trade
+# IDX
 
 [![tests](https://github.com/samindriano/idx-trade/actions/workflows/tests.yml/badge.svg)](https://github.com/samindriano/idx-trade/actions/workflows/tests.yml)
 
-IDX Trade is a point-in-time research and paper-trading project for Indonesia Stock Exchange (IDX) equities in the Regular Market. It combines a daily stock ranking with a rules-based paper portfolio.
+IDX is an independent, point-in-time research project for equities listed on the Indonesia Stock Exchange. Its scope covers investment research and systematic trading. The current paper system ranks stocks daily and simulates trades in the Regular Market.
+
+## Investment research
+
+Longer-horizon research will start with company fundamentals and when investors could first have known them. The existing financial-data work provides an auditable starting point with partial historical coverage. See the [investment research roadmap](coordination/PROJECT_ROADMAP.md#investment-research) for the retained evidence.
 
 ## Project status
 
