@@ -1,6 +1,6 @@
 # IDX Trade — Repository-Wide Team Status
 
-Last coordinated update: 2026-10-10 Asia/Jakarta
+Last coordinated update: 2026-12-02 Asia/Jakarta
 Canonical location: `main:coordination/TEAM_STATUS.md`
 
 ## Authority
@@ -62,6 +62,7 @@ capture systems.
 | Cloudflare production readiness | `WAITING` | Live production remains Version `322b598b` at 100% observe-only; the Windows V1 recovery watchdog is now disabled for the user pause. | Preserve observe-only state; any later recovery activation requires a separate readiness review. |
 | GitHub Actions cost optimization | `WAITING` | Normal-CI optimization is integrated; representative scheduled production measurements are pending. | Measure the next representative scheduled runs. |
 | Stockbit Intraday cloud migration | `PARKED` | The ZAPI-backed cloud production workflow is disabled; the Windows fallback was already disabled. Non-provider tests remain available. | Resume only after the owner decision and single-writer review. |
+| Repository cleanup and history compaction | `ACTIVE` | Codex owns the README refresh, closed-document audit, and local history rehearsal on `codex/repo-cleanup-20261202`. | Validate the cleanup and prepare rollback before any history replacement. |
 | Capture/runtime repository hygiene V3 | `WAITING` | Registry and CI are complete; the local tag-capable atomic cleanup has not been applied. | Apply and verify the documented ref cleanup. |
 | Repository Orchestra policy | `DONE` | PR #128 was squash-merged to `main` at `3413c6f5`; MAIN/root is GPT-6.1 Sol High and configured `default`, `explorer`, and `worker` roles remain GPT-6 Luna XHigh. | Keep the root/worker split; no follow-up is currently required. |
 
