@@ -62,8 +62,8 @@ capture systems.
 | Cloudflare production readiness | `WAITING` | Live production remains Version `322b598b` at 100% observe-only; the Windows V1 recovery watchdog is now disabled for the user pause. | Preserve observe-only state; any later recovery activation requires a separate readiness review. |
 | GitHub Actions cost optimization | `WAITING` | Normal-CI optimization is integrated; representative scheduled production measurements are pending. | Measure the next representative scheduled runs. |
 | Stockbit Intraday cloud migration | `PARKED` | The ZAPI-backed cloud production workflow is disabled; the Windows fallback was already disabled. Non-provider tests remain available. | Resume only after the owner decision and single-writer review. |
-| Repository cleanup and history compaction | `ACTIVE` | Codex owns the README refresh, closed-document audit, and local history rehearsal on `codex/repo-cleanup-20261202`. | Validate the cleanup and prepare rollback before any history replacement. |
-| Capture/runtime repository hygiene V3 | `WAITING` | Registry and CI are complete; the local tag-capable atomic cleanup has not been applied. | Apply and verify the documented ref cleanup. |
+| Repository cleanup and history compaction | `WAITING` | The README and roadmap were refreshed, and 24 historical files were removed from the checkout. A local compact history and rollback mirror were verified. | Owner decision on replacing the ancestry of `main` and handling open PRs. |
+| Capture/runtime repository hygiene V3 | `DONE` | All 18 planned branch removals and four exact archive-tag targets were verified on GitHub on 2026-12-02. | Use the archive tags for forensic recovery. |
 | Repository Orchestra policy | `DONE` | PR #128 was squash-merged to `main` at `3413c6f5`; MAIN/root is GPT-6.1 Sol High and configured `default`, `explorer`, and `worker` roles remain GPT-6 Luna XHigh. | Keep the root/worker split; no follow-up is currently required. |
 
 ## Always-on operational lanes
@@ -160,7 +160,7 @@ Do not reopen Decision research, Path Risk rescue work, probability/payoff rescu
 
 - **E2E cloud-first:** wait for the next genuine scheduled POST_EOD and verify the resulting cloud evidence. Do not manually rerun or backfill 2026-08-27.
 - **Stockbit Intraday:** observe the first eligible cloud post-EOD cycle. Keep the Windows fallback available and restore it only through the documented reversible path if cloud proof fails.
-- **Capture hygiene:** apply the merged `CAPTURE_RUNTIME_HYGIENE_V3_APPLY.md` contract in a local tag-capable environment, then verify protected refs and workflow bytes. Keep PR #36 and current intraday/E2E branches untouched.
+- **Capture hygiene:** recover superseded capture code from `archive/capture-hygiene-v3/*` when needed.
 - **Forward evaluation:** keep PR #89 separate; do not materialize protected targets or mutate counters, runtime, schedulers, or outcomes.
 
 Historical PIT, ownership/free-float, market-breadth, old CA, O2, Stage3/4/5, Decision intermediate, and rejected source experiments remain archived or tombstoned. Recover them only through `archive/hygiene-v2/*` evidence when forensic reconstruction is required.
