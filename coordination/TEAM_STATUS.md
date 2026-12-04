@@ -92,7 +92,7 @@ These lanes may continue independently but must not silently change frozen V4-X1
 | Historical/open/price-basis remediation | `PARKED` | Historical evidence only. | Do not revive rejected approximate executable sources. |
 | Personal KSEI | `PARKED` | Private observation/reconciliation design only. | Resume only with a separately approved authenticated task. |
 | HSC ownership and filing publication | `DONE` | Replayed the November HSC announcement (383 codes, 300 marked new) from two public copies. Recovered issuer release evidence for two BBCA periods and replayed three TGRA filing announcements. | Bounded source audit completed on 2026-12-05. Continuous HSC history and TGRA attachment-byte validation remain open. |
-| Investment model temporal prototype | `ACTIVE` | Codex owns an isolated long-horizon investment prototype using independent research inputs and temporal validation. | Freeze the research panel and compare pooled and sector-routed rankings. |
+| Investment model temporal prototype | `ACTIVE` | Walk-forward comparisons ran on broad and public research samples. | Complete replay checks and test dividend yield separately from the dividend-inclusive target. |
 | Isolated pre-admission alpha research | `ACTIVE` | Branch `codex/alpha-available-data-20260919` is conducting target-free source/PIT, provenance, robustness, and mechanism audits; current market-context audit is structural-only and source-admission-blocked. | Continue only in the isolated lane; do not touch V4-X1, Decision V2, canonical data, protected outcomes, capture/runtime, cloud, or production. |
 
 ## Technical anchors
