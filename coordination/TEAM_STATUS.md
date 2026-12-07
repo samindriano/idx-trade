@@ -1,6 +1,6 @@
 # IDX — Repository-Wide Team Status
 
-Last coordinated update: 2026-12-05 Asia/Jakarta
+Last coordinated update: 2026-12-08 Asia/Jakarta
 Canonical location: `main:coordination/TEAM_STATUS.md`
 
 ## Authority
@@ -104,6 +104,7 @@ These lanes may continue independently but must not silently change frozen V4-X1
 | Research EOD price archive coverage | `DONE` | Standalone Yahoo EOD research dataset gained 130,714 validated bars, reaching 1,052,759/1,067,937 traded ticker-sessions (98.58%) and 826/826 on 2026-12-04. Reverse API Engineer run `299f57da4cac` cross-checked TradingView and Yahoo and observed Investing.com HTTP 403. | Results in `~/.codex/idx-price-coverage-20261206/coverage.json`. Historic Yahoo gaps retained and documented. |
 | Research EOD gaps and foreign flow | `DONE` | All 15,178 Yahoo gaps had IDX regular volume. Verified raw OHLCV for 10,116 gaps, leaving 5,062 with HLCV and unverified open. Cross-source OHLCV coverage 99.53%. Separate official foreign-flow extension adds 75,731 bars for 79 sessions through 2026-12-04. | See `~/.codex/idx-eod-recovery-20261206/results_final.json`. Yahoo price basis and IDX raw recovery are separate. |
 | Isolated pre-admission alpha research | `ACTIVE` | Branch `codex/alpha-available-data-20260919` is conducting target-free source/PIT, provenance, robustness, and mechanism audits; current market-context audit is structural-only and source-admission-blocked. | Continue only in the isolated lane; do not touch V4-X1, Decision V2, canonical data, protected outcomes, capture/runtime, cloud, or production. |
+| Local data-mining progress board | `ACTIVE` | Local board at `http://127.0.0.1:8874` (Task Scheduler, always on) tracks 46 data targets with fixed final targets, a change log, and agent briefs; all 56 targets were measured on 2026-12-08 and the market window was extended to 2 Jan 2020-4 Dec 2026 (1,670 sessions, exact IDX probe). Local-only repo `~/.codex/idx-progress-dashboard` commit `bfe059c`. | Workers write `~/.codex/idx-data-mining/<id>/coverage.json`; see `TARGET_REVIEW.md` there. Credit rating and ESG are parked; no research artifact, frozen science, or canonical dataset is changed. |
 
 ## Technical anchors
 
